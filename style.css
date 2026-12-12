@@ -458,3 +458,7 @@ a:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 3px;
 }
+
+.card-mais {
+    grid-column: 1 / -1;
+}
