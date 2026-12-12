@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos de Victor Gabriel Serra desenvolvidos no Programa Trilhas.">
     <title>Meus projetos | Victor Gabriel</title>
+    <link rel="icon" href="img/gbl.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,57 +18,132 @@
                  class="foto-perfil">
 
             <h1>Victor Gabriel Serra</h1>
-            <p>Desenvolvedor Front-end no Programa Trilhas</p>
+            <p>Desenvolvedor Front-end em formação · Programa Trilhas</p>
         </header>
 
-        <section class="conteudo">
+        <section class="conteudo conteudo-largo">
             <h2>Meus projetos</h2>
 
             <p class="introducao">
-                Aqui apresento meus projetos e atividades de programação.
-                Esta página será atualizada conforme eu aprender coisas novas.
+                Projetos e atividades que desenvolvi durante o Programa Trilhas.
+                Cada um mostra uma etapa do que aprendi, do Git ao JavaScript.
             </p>
 
             <div class="projetos">
 
                 <article class="card-projeto">
-                    <div class="imagem-projeto" aria-hidden="true">
-                        &lt;/&gt;
-                    </div>
+                    <img src="img/projeto-formulario.jpg"
+                         alt="Tela do formulário de inscrição do Programa Trilhas"
+                         class="imagem-projeto">
 
                     <div class="texto-projeto">
-                        <h3>Meu primeiro site</h3>
+                        <span class="selo">Desafio 2</span>
+                        <h3>Formulário de inscrição com validação</h3>
 
                         <p>
-                            Página criada para praticar HTML, CSS
-                            e os fundamentos do desenvolvimento web.
+                            Formulário de inscrição do Programa Trilhas, feito a partir de um
+                            layout. Valida cada campo com JavaScript, confere os dígitos do CPF,
+                            aplica máscaras de CPF e telefone e se adapta ao celular.
                         </p>
 
-                        <a href="https://github.com/victorgabrielserra2008-boop/lista-de-compras" target="_blank"
-                           rel="noopener noreferrer"
-                           class="botao botao-menor">
-                            Ver projeto
-                        </a>
+                        <ul class="tecnologias" aria-label="Tecnologias usadas">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+
+                        <div class="acoes-projeto">
+                            <a href="https://yury2502.github.io/Desafio-2-Formul-rio-com-Valida-o/"
+                               target="_blank" rel="noopener noreferrer"
+                               class="botao botao-menor botao-destaque">
+                                Ver online
+                            </a>
+                            <a href="https://github.com/yury2502/Desafio-2-Formul-rio-com-Valida-o"
+                               target="_blank" rel="noopener noreferrer"
+                               class="botao botao-menor">
+                                Código
+                            </a>
+                        </div>
                     </div>
                 </article>
 
                 <article class="card-projeto">
-                    <div class="imagem-projeto" aria-hidden="true">
-                        { }
+                    <img src="img/projeto-portfolio.jpg"
+                         alt="Página inicial deste portfólio"
+                         class="imagem-projeto">
+
+                    <div class="texto-projeto">
+                        <span class="selo">Projeto do Trilhas</span>
+                        <h3>Portfólio pessoal</h3>
+
+                        <p>
+                            Este site. Começou no início do programa e foi atualizado no
+                            desafio final. Tem várias páginas, layout responsivo, ícones em SVG
+                            e é publicado no GitHub Pages.
+                        </p>
+
+                        <ul class="tecnologias" aria-label="Tecnologias usadas">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>GitHub Pages</li>
+                        </ul>
+
+                        <div class="acoes-projeto">
+                            <a href="https://victorgabrielserra2008-boop.github.io/Meu-Portif-lio-gbl/"
+                               target="_blank" rel="noopener noreferrer"
+                               class="botao botao-menor botao-destaque">
+                                Ver online
+                            </a>
+                            <a href="https://github.com/victorgabrielserra2008-boop/Meu-Portif-lio-gbl"
+                               target="_blank" rel="noopener noreferrer"
+                               class="botao botao-menor">
+                                Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-projeto">
+                    <div class="imagem-projeto imagem-icone" aria-hidden="true">
+                        <span>git commit</span>
                     </div>
 
                     <div class="texto-projeto">
-                        <h3>Lógica de programação</h3>
+                        <span class="selo">Aula de Git</span>
+                        <h3>Lista de compras com Git</h3>
 
                         <p>
-                            Espaço para apresentar uma atividade de lógica
-                            desenvolvida durante o Programa Trilhas.
+                            Exercício de versionamento. Uma lista de compras simples, alterada
+                            em vários commits, para praticar criar, editar e remover itens
+                            com Git e enviar as mudanças para o GitHub.
                         </p>
 
-                        <a href="https://github.com/" target="_blank"
-                           rel="noopener noreferrer"
+                        <ul class="tecnologias" aria-label="Tecnologias usadas">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+
+                        <div class="acoes-projeto">
+                            <a href="https://github.com/victorgabrielserra2008-boop/lista-de-compras"
+                               target="_blank" rel="noopener noreferrer"
+                               class="botao botao-menor">
+                                Código
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-projeto card-mais">
+                    <div class="texto-projeto">
+                        <h3>Mais no GitHub</h3>
+                        <p>
+                            Outros exercícios e estudos ficam no meu perfil do GitHub,
+                            que atualizo conforme aprendo coisas novas.
+                        </p>
+                        <a href="https://github.com/victorgabrielserra2008-boop"
+                           target="_blank" rel="noopener noreferrer"
                            class="botao botao-menor">
-                            Ver projeto
+                            Ver perfil no GitHub
                         </a>
                     </div>
                 </article>
